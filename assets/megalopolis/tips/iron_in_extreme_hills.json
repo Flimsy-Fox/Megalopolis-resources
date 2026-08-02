@@ -1,7 +1,7 @@
 {
   "tip": {
     "translate": "megalopolis.tip.iron_in_extreme_hills",
-    "bold": true,
-    "color": "green"
+    "bold": false,
+    "color": "white"
   }
 }
