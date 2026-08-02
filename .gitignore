@@ -5,3 +5,7 @@
 *.zip
 *.tgz
 *.sig
+
+#Editor project files
+*.kra
+*.kra~
