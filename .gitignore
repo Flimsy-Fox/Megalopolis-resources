@@ -9,3 +9,6 @@
 #Editor project files
 *.kra
 *.kra~
+
+#Individual files
+pack-small.png
