@@ -1,4 +1,6 @@
 {
     "megalopolis.tip.iron_in_extreme_hills": "Running out of iron? Extreme hills biomes have loads of iron.",
-    "megalopolis.tip.fire_spread": "Fire spreads differently than you might expect. Be careful with that flint and steel!"
+    "megalopolis.tip.fire_spread": "Fire spreads differently than you might expect. Be careful with that flint and steel!",
+    "megalopolis.tip.finite_water": "Water is finite!",
+    "megalopolis.tip.pollution": "Burning things causes smoke that's hard to remove."
 }
