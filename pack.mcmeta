@@ -1,5 +1,5 @@
 {
-    pack: {
+    "pack": {
         "description": "Resources for the Megalopolis modpack.",
         "pack_format": 34
     }
