@@ -1,5 +1,6 @@
 {
-  "tip": {
+  "type": "tipsmod:simple",
+  "text": {
     "translate": "megalopolis.tip.fire_spread",
     "bold": false,
     "color": "#fb952b"

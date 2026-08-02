@@ -1,7 +1,8 @@
 {
-  "tip": {
-    "translate": "megalopolis.tip.pollution",
-    "bold": false,
-    "color": "white"
+    "type": "tipsmod:simple",
+    "text": {
+        "translate": "megalopolis.tip.pollution",
+        "bold": false,
+        "color": "white"
   }
 }
